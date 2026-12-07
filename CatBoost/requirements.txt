@@ -1,0 +1,4 @@
+catboost==1.2.10
+numpy
+pandas
+openpyxl
